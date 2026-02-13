@@ -1,13 +1,10 @@
+console.log("Hello, World!");
 // Variables 
 const name = "Micheal"
 let age = "30"
     age = "31"
 
-
-
-
 //Data Types 
-
 const names = ["Micheal", "Sarah", "John"] //Array
 const person = {name: "Alice", 
     age: 30, 
